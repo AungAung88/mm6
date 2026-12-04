@@ -315,14 +315,14 @@ h1 {
 }
 
 .meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.375rem 1rem;
   margin: 0 0 1rem;
 }
 
 .meta-row {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 0.375rem 1rem;
-  margin-bottom: 0.375rem;
+  display: contents;
 }
 
 .meta dt {
